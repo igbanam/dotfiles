@@ -44,7 +44,6 @@ vnoremap <silent><nowait><expr> <C-b> coc#float#has_scroll() ? coc#float#scroll(
 g:coc_global_extensions = [
   'coc-java',
   'coc-json',
-  'coc-phpactor',
   'coc-tsserver',
   'coc-solargraph',
   'coc-pyright',
