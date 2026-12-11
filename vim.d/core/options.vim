@@ -6,7 +6,7 @@ set complete-=i        # do not parse included files in autocomplete
 set diffopt+=vertical  # force fugitive to diff using vertical splits
 set expandtab          # convert tabs to spaces; KISS
 set exrc               # project-specific vimrc
-set history=50         # increase how many entries we can keep in the history
+set history=200        # increase how many entries we can keep in the history
 set incsearch          # do incremental searching
 set laststatus=2       # always display the status line
 set autowrite          # Write file when switching buffers
