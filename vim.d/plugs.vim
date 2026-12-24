@@ -79,6 +79,7 @@ Plug 'vim-ruby/vim-ruby',               { 'for': 'ruby' }
 Plug 'vim-scripts/vim-auto-save'
 Plug 'wakatime/vim-wakatime'
 Plug 'wellle/targets.vim'
+Plug 'igbanam/blood-dye'
 # ------------------------------------------------------------------------ }}}
 plug#end()
 
