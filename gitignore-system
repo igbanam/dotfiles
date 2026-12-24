@@ -64,3 +64,5 @@ docs/superpowers
 .ignore
 
 .superpowers/
+
+**/.claude/settings.local.json
